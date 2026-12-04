@@ -34,6 +34,7 @@ export const loader = async ({ params }: LoaderFunctionArgs) => {
         }
         return product
     }
+    return null;
 }
 
 const availabilityOptions = [
