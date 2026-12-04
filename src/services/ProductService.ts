@@ -1,4 +1,4 @@
-import { boolean, safeParse } from "valibot";
+import { safeParse } from "valibot";
 
 import { DrafProduct, ProductSchema, ProductsSchema, type Product } from "../types";
 import axios from "axios";
